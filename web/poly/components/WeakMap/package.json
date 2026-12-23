@@ -10,7 +10,7 @@
   "devDependencies": {
     "mocha": "*",
     "chai": "*",
-    "grunt": "~0.4.1",
+    "grunt": "~1.6.3",
     "karma-mocha": "*",
     "karma-ie-launcher": "*",
 		"karma-safari-launcher": "*",
